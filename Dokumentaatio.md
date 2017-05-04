@@ -21,7 +21,7 @@ Huomaa että jokaisen dokumentin pituus on n. 1-2 A4, poislukien kuvat ja tauluk
 * Työn mahdolliset puutteet ja parannusehdotukset
 * Lähteet
 
-#### Testausdokumentti
+#### Testausdokumentti 5op
 * Mitä on testattu, miten tämä tehtiin
 * Minkälaisilla syötteillä testaus tehtiin (vertailupainotteisissa töissä tärkeää)
 * Miten testit voidaan toistaa
