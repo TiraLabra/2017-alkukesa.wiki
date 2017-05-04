@@ -1,5 +1,3 @@
-# Aikatauluvaatimukset muuttuvat vielä radikaalisti. Palautusaikataulu päivittyy aloitusluentoon mennessä.
-
 # Viikko 1: 
 
 * Palautus 1: perjantai 19.5. klo 23:59
