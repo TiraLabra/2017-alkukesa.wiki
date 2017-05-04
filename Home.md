@@ -25,9 +25,9 @@ Kurssilla opiskelija toteuttaa ohjelman, joka ratkaisee jonkin ohjelmointiongelm
 
 Kurssi pidetään osittain verkkokurssina, kaikki viikoittaiset palautukset tapahtuvat verkon kautta. Ainoa pakollinen tapaaminen laitoksella on aloitusluento sekä loppudemot. Lisätietoa palautuksista [täällä](Palautukset).
 
-Ohjelma toteutetaan **ohjaajan hyväksymällä** kielellä (esim. Java, C), sen ohjelmointikäytänteitä noudattaen. 
+Ohjelma toteutetaan **ohjaajan hyväksymällä** kielellä (yleensä Java), sen ohjelmointikäytänteitä noudattaen. Muut kielet ovat mahdollisia mutta tämä kurssi ei välttämättä ole erityisen sopiva uuden kielen opiskeluun.
 
-Kurssin ensisijainen tavoite on oppia toteuttamaan itse tietorakenteita, ja tästä syystä tarvittavat algoritmit ja tietorakenteet tulee toteuttaa itse. Nyrkkisääntönä vain perustietotyyppejä, taulukoita ja merkkijonoja saa käyttää, muu on tehtävä itse, erityisesti Tietorakenteet-kurssilla opetellut rakenteet. Muita apuvälineitä, kuten tiedostonkäsittelyluokkia, saa tietenkin käyttää. **Valmiita tietorakenteita (esim. Javassa: ArrayList, HashMap...) tai algoritmeja (esim. Collections.sort) ei saa käyttää lopullisessa työssä** ja myös niiden importit kannattaa poistaa. Jos olet epävarma jonkin luokan käyttämisestä, kysy ohjaajalta. 
+Kurssin ensisijainen tavoite on oppia toteuttamaan itse tietorakenteita, ja tästä syystä tarvittavat algoritmit ja tietorakenteet tulee toteuttaa itse. Nyrkkisääntönä vain perustietotyyppejä, **taulukoita** ja **merkkijonoja** saa käyttää, muu on tehtävä itse, erityisesti Tietorakenteet-kurssilla opetellut rakenteet. **Muita apuvälineitä, kuten tiedostonkäsittelyluokkia, saa tietenkin käyttää**. **Valmiita tietorakenteita (esim. Javassa: ArrayList, HashMap...) tai algoritmeja (esim. Collections.sort) ei saa käyttää lopullisessa työssä** ja myös niiden importit kannattaa poistaa. Jos olet epävarma jonkin luokan käyttämisestä, kysy ohjaajalta. 
  
 Hyväksi koettu tapa tehdä työ vaiheittain on laittaa ensin kuntoon algoritmin ydin käyttäen kielen standardikirjastojen valmista kalustoa (jonot, keot, järjestämisalgoritmit). Kannattaa siis pyrkiä toteuttamaan algoritmin ydin nopeasti ja sen jälkeen korvata käytetty kalusto omilla toteutuksilla. Eli toteuttaa rajapintojen takana olevat rakenteet ja/tai algoritmit itse.  Tätä tapaa käytetään osapalautusten pohjana algoritmin/tietorakenteiden kehityksen osalta. Mikäli toteutat työn erilaisella lähestymistavalla, sovi työn edistymisen "Milestone":t jo 1. viikon aikana ohjaajan kanssa.
 
@@ -40,7 +40,7 @@ Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskus
 * Voiko algoritmin aikavaativuutta parantaa lisäämällä tilavaativuutta? Miten?
 
 ## Arvosteluperusteet
-### HUOM! arvosteluperusteet muuttuvat vielä!
+### HUOM! Arvosteluperusteet ja pisterajat ovat vanhentuneet ja muuttuvat vielä!
 
 * Ohjelma: 30 p
    * Toimivuus ja ominaisuudet 10 p
