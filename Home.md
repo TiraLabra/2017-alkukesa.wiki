@@ -19,7 +19,7 @@ Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 [Demotilaisuus](Demotilaisuus) **TBD**.
 
 ## Kurssin suorittaminen
-Kurssin työmäärä on opintopisteiden (3 tai 5) perusteella n. 80 tuntia. Varaudu siis käyttämään työhön 13 tuntia viikossa jokaisella viikolla.
+Kurssin työmäärä on opintopisteiden (3 tai 5) perusteella n. 80 tuntia. Varaudu siis käyttämään työhön 16 tuntia viikossa jokaisella viikolla.
  
 Kurssilla opiskelija toteuttaa ohjelman, joka ratkaisee jonkin ohjelmointiongelman. Ongelmanratkaisuun käytetään sopivia algoritmeja sekä tietorakenteita. Oppimismatriisin tiedoista poiketen, opiskelja valitsee ratkaistavan ongelman yhdessä ohjaajan kanssa. Suoritus ei edellytä oman algoritmin kehittämistä. Tämäkin on mahdollista, mikäli opiskelija haluaa haastavamman aiheen. Keskeistä työssä on, että ohjelma on toimiva ja tehokas. Sen tulee kaikissa tapauksissa antaa nopeasti oikea vastaus. Työn aiheesta riippuu, miten suuria tapauksia ohjelman tulee pystyä käsittelemään. Tämä sovitaan ohjaajan kanssa. Mahdollisia aiheita voi katsoa [täältä](Aiheita).
 
