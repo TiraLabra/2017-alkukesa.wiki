@@ -1,10 +1,10 @@
-# Tietorakenteiden harjoitustyö periodi 4, kevät 2017
+# Tietorakenteiden harjoitustyö alkukesä 2017
 ## Ohjaaja
 
 * Saska Dönges, saskeli@ircnet, (etunimi@cs.helsinki.fi)
 
 ## Aloitustilaisuus
-Kaikille pakollinen aloitustilaisuus keskiviikkona 15.3. klo 16-18 luokassa B119. 
+Kaikille pakollinen aloitustilaisuus perjantaina 12.5. klo 16-18 luokassa B119.
 
 Jos et pääse paikalle, ota yhteyttä ohjaajaan. 
 
@@ -12,14 +12,14 @@ Jos et pääse paikalle, ota yhteyttä ohjaajaan.
 Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 
 ## Ohjaus
-* Torstaisin klo 16-19 luokassa BK107
+* TBD
 * Ota yhteyttä jos haluaisit tavata johonkin muuhun aikaan
 
 ## Demotilaisuus
-[Demotilaisuus](Demotilaisuus) järjestetään **keskiviikkona** 3.5. luokassa **B222** kello **16**. Mikäli et pääse paikalle, ilmoita siitä mahdollisimman ajoissa ohjaajalle niin järjestetään korvaavaa tilaisuutta tai tehtävää.
+[Demotilaisuus](Demotilaisuus) **TBD**.
 
 ## Kurssin suorittaminen
-Kurssin työmäärä on opintopisteiden (3-4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
+Kurssin työmäärä on opintopisteiden (3 tai 5) perusteella n. 80 tuntia. Varaudu siis käyttämään työhön 13 tuntia viikossa jokaisella viikolla.
  
 Kurssilla opiskelija toteuttaa ohjelman, joka ratkaisee jonkin ohjelmointiongelman. Ongelmanratkaisuun käytetään sopivia algoritmeja sekä tietorakenteita. Oppimismatriisin tiedoista poiketen, opiskelja valitsee ratkaistavan ongelman yhdessä ohjaajan kanssa. Suoritus ei edellytä oman algoritmin kehittämistä. Tämäkin on mahdollista, mikäli opiskelija haluaa haastavamman aiheen. Keskeistä työssä on, että ohjelma on toimiva ja tehokas. Sen tulee kaikissa tapauksissa antaa nopeasti oikea vastaus. Työn aiheesta riippuu, miten suuria tapauksia ohjelman tulee pystyä käsittelemään. Tämä sovitaan ohjaajan kanssa. Mahdollisia aiheita voi katsoa [täältä](Aiheita).
 
@@ -32,14 +32,16 @@ Kurssin ensisijainen tavoite on oppia toteuttamaan itse tietorakenteita, ja täs
 Hyväksi koettu tapa tehdä työ vaiheittain on laittaa ensin kuntoon algoritmin ydin käyttäen kielen standardikirjastojen valmista kalustoa (jonot, keot, järjestämisalgoritmit). Kannattaa siis pyrkiä toteuttamaan algoritmin ydin nopeasti ja sen jälkeen korvata käytetty kalusto omilla toteutuksilla. Eli toteuttaa rajapintojen takana olevat rakenteet ja/tai algoritmit itse.  Tätä tapaa käytetään osapalautusten pohjana algoritmin/tietorakenteiden kehityksen osalta. Mikäli toteutat työn erilaisella lähestymistavalla, sovi työn edistymisen "Milestone":t jo 1. viikon aikana ohjaajan kanssa.
 
 ## 5 Opintopisteen arvoinen suoritus
-Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskustelee asiasta ohjaajan kanssa **kurssin alussa**. Esimerkki lisäopintopisteeseen oikeuttavasta tekijästä: huomattavasti yksityiskohtaisempi kirjallinen selonteko ohjelman toiminnasta ja pienten optimointien vertailu: 
+Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskustelee asiasta ohjaajan kanssa **kurssin alussa**. Esimerkki lisäopintopisteisiin oikeuttavasta tekijästä: huomattavasti yksityiskohtaisempi kirjallinen selonteko ohjelman toiminnasta ja pienten optimointien vertailu: 
 * Minkälaisilla syötteillä ohjelma toimii hyvin? Miksi? 
 * Minkälaisilla syötteillä ohjelma toimii huonosti? Miksi? 
 * Pseudokoodin ja todellisen koodin väliset ongelmat (esim. kuinka usein algoritmi joutuu muokkaamaan listaa muualta kuin alusta tai lopusta). Miten nämä voidaan parhaiten ottaa huomioon tietorakenteissa ja ohjelman yleisessä toiminnallisuudessa? 
 * Testaa ja raportoi muutaman optimoinnin/muutoksen tuoma vaihtelu ohjelman suorituskykyyn.
 * Voiko algoritmin aikavaativuutta parantaa lisäämällä tilavaativuutta? Miten?
 
-## Arvosteluperusteet 
+## Arvosteluperusteet
+### HUOM! arvosteluperusteet muuttuvat vielä!
+
 * Ohjelma: 30 p
    * Toimivuus ja ominaisuudet 10 p
    * Testaus 10 p
