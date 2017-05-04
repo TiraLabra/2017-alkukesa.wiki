@@ -4,7 +4,7 @@ Koodin lisäksi tehtävänä on neljä dokumenttia: määrittelydokumentti, tote
 
 Huomaa että jokaisen dokumentin pituus on n. 1-2 A4, poislukien kuvat ja taulukot (todellinen pituus voi olla siis jopa 3-4 sivua).
 
-###Vaaditut dokumentit:
+### Vaaditut dokumentit:
  
  
 #### Määrittelydokumentti
