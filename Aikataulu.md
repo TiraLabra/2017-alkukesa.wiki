@@ -44,7 +44,7 @@
  
 # Viikko 5:
 
-* Palautus 5: perjantai 16.4. klo 23:59
+* Palautus 5: perjantai 16.6. klo 23:59
    * Toinen vertaisarviointi tehtynä
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutusdokumentaatiota kirjoitettu
    * Testausdokumentaatiota kirjoitettu.**5op**
