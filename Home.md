@@ -12,7 +12,7 @@ Jos et pääse paikalle, ota yhteyttä ohjaajaan.
 Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 
 ## Ohjaus
-* TBD
+* Ohjausta järjestetään perjantaisin 17-19 exactumin luokassa B221 (yläpaja)
 * Ota yhteyttä jos haluaisit tavata johonkin muuhun aikaan
 
 ## Demotilaisuus
