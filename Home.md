@@ -1,4 +1,7 @@
 # Tietorakenteiden harjoitustyö alkukesä 2017
+
+## *Viikolla 21 ohjaus poikkeuksellisesti keskiviikkona 12.5. kello 17-19.*
+
 ## Ohjaaja
 
 * Saska Dönges, saskeli@ircnet, (etunimi@cs.helsinki.fi)
@@ -14,6 +17,7 @@ Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 ## Ohjaus
 * Ohjausta järjestetään perjantaisin 17-19 exactumin luokassa B221 (yläpaja)
 * Ota yhteyttä jos haluaisit tavata johonkin muuhun aikaan
+* **Ohjaus viikolla 21 poikkeuksellisesti Keskiviikkona 17-19**
 
 ## Demotilaisuus
 [Demotilaisuus](Demotilaisuus) **TBD**.
