@@ -1,6 +1,6 @@
 # Tietorakenteiden harjoitustyö alkukesä 2017
 
-## *Viikolla 21 ohjaus poikkeuksellisesti keskiviikkona 12.5. kello 17-19.*
+## *Viikolla 22 ohjaus poikkeuksellisesti torstaina 1.6. kello 17-19.*
 
 ## Ohjaaja
 
@@ -18,6 +18,7 @@ Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 * Ohjausta järjestetään perjantaisin 17-19 exactumin luokassa B221 (yläpaja)
 * Ota yhteyttä jos haluaisit tavata johonkin muuhun aikaan
 * **Ohjaus viikolla 21 poikkeuksellisesti Keskiviikkona 17-19**
+* **Ohjaus viikolla 22 poikkeuksellisesti Torstaina 17-19**
 
 ## Demotilaisuus
 [Demotilaisuus](Demotilaisuus) **TBD**.
