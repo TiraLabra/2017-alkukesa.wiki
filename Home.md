@@ -1,7 +1,5 @@
 # Tietorakenteiden harjoitustyö alkukesä 2017
 
-## *Viikolla 22 ohjaus poikkeuksellisesti torstaina 1.6. kello 17-19.*
-
 ## Ohjaaja
 
 * Saska Dönges, saskeli@ircnet, (etunimi@cs.helsinki.fi)
