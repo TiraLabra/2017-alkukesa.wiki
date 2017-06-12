@@ -19,7 +19,7 @@ Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
 * **Ohjaus viikolla 22 poikkeuksellisesti Torstaina 17-19**
 
 ## Demotilaisuus
-[Demotilaisuus](Demotilaisuus) järjestetään torstaina 22.6. kello 16-18. Ilmoita mahdollisimman hyvissä ajoin jos et pääse paikalle.
+[Demotilaisuus](Demotilaisuus) järjestetään torstaina 22.6. kello 16-18 luokassa b222. Ilmoita mahdollisimman hyvissä ajoin jos et pääse paikalle.
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (3 tai 5) perusteella n. 80 tuntia. Varaudu siis käyttämään työhön 16 tuntia viikossa jokaisella viikolla.
