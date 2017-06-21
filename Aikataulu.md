@@ -55,7 +55,7 @@
 
 ## Demotilaisuus
 
-* Torstaina 22.6. kello 16-18 exactumin luokassa B222.
+* Torstaina 22.6. kello 16-18 exactumin pääsisäänkäynnillä.
 * Ilmoita ohjaajalle jos et pääse paikalle.
 
 # LOPULLINEN PALAUTUS perjantai 23.6. klo 23:59
